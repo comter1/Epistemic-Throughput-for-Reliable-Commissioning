@@ -91,3 +91,8 @@ The original `results/` and `release/` directories remain preserved artifacts us
 legacy display names. CSV presentation copies keep internal method keys and add
 human-readable display names. The saved protocol and checkpoint hashes continue
 to identify the original scientific run.
+
+
+## 腕部实验汇总（2026-12-12）
+
+本轮已尝试的腕部实验、文件用途、结果和运行入口见 [腕部实验总索引](WRIST_EXPERIMENTS_README.md)。

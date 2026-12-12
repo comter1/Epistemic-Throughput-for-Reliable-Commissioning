@@ -1,0 +1,3 @@
+-r ../wrist_selector_learning_v1/requirements.txt
+matplotlib==3.8.4
+contourpy==1.3.2

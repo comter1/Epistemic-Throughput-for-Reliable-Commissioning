@@ -1,0 +1,22 @@
+{
+  "syntax_passed": [
+    "wrist_three_joint_pilot/run.py",
+    "wrist_three_joint_pilot/audit.py",
+    "wrist_three_joint_pilot/plant.py",
+    "wrist_three_joint_pilot/__init__.py",
+    "wrist_multifault_pilot/run.py",
+    "wrist_multifault_pilot/plant.py",
+    "wrist_multifault_pilot/__init__.py"
+  ],
+  "group_counts": {
+    "0": 32,
+    "1": 32,
+    "2": 32,
+    "3": 32,
+    "4": 32,
+    "5": 32,
+    "6": 32,
+    "7": 32
+  },
+  "physical_experiment_run": false
+}

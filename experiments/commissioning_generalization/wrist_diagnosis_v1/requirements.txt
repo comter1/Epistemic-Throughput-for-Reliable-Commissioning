@@ -1,0 +1,4 @@
+# Versions used for the delivered physical integration smoke test.
+numpy==1.26.4
+mujoco==3.3.3
+networkx==3.3
